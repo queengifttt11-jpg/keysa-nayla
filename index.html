@@ -1,0 +1,1280 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4d8050">
+
+<title>HAPPY MOTHER'S DAY ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green-dark: #365e3d;
+    --green: #56875a;
+    --green-soft: #83a979;
+    --green-light: #dcebd4;
+    --yellow: #f2d45c;
+    --yellow-soft: #fff3c5;
+    --cream: #f8f8ed;
+    --white: #fffef9;
+    --text: #5c654d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #eef2df;
+    color: var(--text);
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* BACKGROUND DECORATION */
+
+body::before {
+    content: "🌻";
+    position: fixed;
+    top: 15px;
+    left: 12px;
+    font-size: 45px;
+    opacity: .2;
+    transform: rotate(-20deg);
+    pointer-events: none;
+    z-index: 0;
+}
+
+body::after {
+    content: "🍃";
+    position: fixed;
+    bottom: 15px;
+    right: 12px;
+    font-size: 45px;
+    opacity: .25;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.floating {
+    position: fixed;
+    pointer-events: none;
+    z-index: 0;
+    opacity: .7;
+    animation: float 5s ease-in-out infinite;
+}
+
+.floating.one {
+    top: 18%;
+    right: 7%;
+    font-size: 25px;
+}
+
+.floating.two {
+    bottom: 20%;
+    left: 5%;
+    font-size: 24px;
+    animation-delay: 2s;
+}
+
+.floating.three {
+    top: 65%;
+    right: 4%;
+    font-size: 19px;
+    animation-delay: 1s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(10deg); }
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    max-width: 680px;
+    background: rgba(255,254,249,.97);
+    border: 1px solid #dce8d1;
+    border-radius: 27px;
+    padding: 35px 28px;
+    box-shadow: 0 15px 40px rgba(54,94,61,.13);
+    animation: appear .6s ease;
+}
+
+.slide.active {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.top-decoration {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.small-title {
+    text-align: center;
+    color: #91a875;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    color: var(--green-dark);
+    text-align: center;
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    color: var(--green-dark);
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.description {
+    text-align: center;
+    font-size: 12px;
+    color: #87916f;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+/* OPENING PAGE */
+
+.opening-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 65vh;
+}
+
+.envelope-image {
+    display: block;
+    width: 100%;
+    max-width: 290px;
+    height: 255px;
+    object-fit: contain;
+    margin: 22px auto;
+    animation: envelopeFloat 3s ease-in-out infinite;
+}
+
+@keyframes envelopeFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+.opening-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 43px;
+    color: var(--green-dark);
+    margin: 12px 0;
+}
+
+.opening-description {
+    font-size: 12px;
+    color: #87916f;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.open-button {
+    padding: 13px 40px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    background: var(--green);
+    box-shadow: 0 5px 15px rgba(54,94,61,.2);
+}
+
+.open-button:hover {
+    background: var(--green-dark);
+}
+
+/* BUTTON */
+
+button {
+    border: none;
+    background: var(--green);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: var(--green-dark);
+    transform: translateY(-2px);
+}
+
+button.back {
+    background: #e8eddb;
+    color: var(--green-dark);
+}
+
+button.back:hover {
+    background: #d8e5cb;
+}
+
+button:disabled {
+    opacity: .35;
+    cursor: not-allowed;
+}
+
+/* QUESTION SECTION */
+
+.question-card {
+    background: #f4f7eb;
+    border: 1px solid #dce8d1;
+    border-radius: 18px;
+    padding: 19px;
+    margin-bottom: 17px;
+}
+
+.question-number {
+    color: #91a875;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
+}
+
+.question-card h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #4e6847;
+    line-height: 1.8;
+    margin-bottom: 13px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 95px;
+    border: 1px solid #d8e4cc;
+    border-radius: 13px;
+    padding: 13px;
+    background: #fffef9;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #536449;
+    outline: none;
+    resize: vertical;
+}
+
+textarea:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(86,135,90,.1);
+}
+
+textarea::placeholder {
+    color: #aab49a;
+}
+
+.submit-area {
+    text-align: center;
+    margin-top: 22px;
+}
+
+.submit-button {
+    padding: 13px 28px;
+    background: var(--green);
+}
+
+.submit-status {
+    font-size: 11px;
+    color: #82916c;
+    margin-top: 13px;
+    line-height: 1.8;
+}
+
+/* CALENDAR */
+
+.calendar-box {
+    background: #f4f7eb;
+    border-radius: 20px;
+    padding: 22px 15px;
+    margin: 25px 0;
+    border: 1px solid #dce8d1;
+}
+
+.calendar-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.calendar-header h2 {
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.calendar-header p {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #91a875;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    text-align: center;
+}
+
+.calendar div {
+    padding: 9px 0;
+    font-size: 12px;
+    border-radius: 50%;
+}
+
+.day-name {
+    font-weight: 700;
+    color: #82966c;
+}
+
+.date {
+    color: #657354;
+}
+
+.date.special {
+    background: var(--yellow);
+    color: #4d633d;
+    font-weight: 700;
+    box-shadow: 0 0 0 5px #f8edc5;
+    position: relative;
+}
+
+.date.special::after {
+    content: "♥";
+    position: absolute;
+    color: #56875a;
+    font-size: 10px;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.birthday-message {
+    text-align: center;
+    line-height: 2;
+    font-size: 13px;
+    color: #657354;
+    margin-top: 20px;
+}
+
+.birthday-message strong {
+    display: block;
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    color: var(--green-dark);
+    margin-top: 8px;
+}
+
+/* MEMORY GALLERY */
+
+.memories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.memory-card {
+    background: #f4f7eb;
+    border: 1px solid #dce8d1;
+    border-radius: 16px;
+    overflow: hidden;
+    text-align: center;
+    padding: 8px 8px 0;
+    box-shadow: 0 5px 12px rgba(54,94,61,.06);
+}
+
+/* FOTO PORTRAIT */
+
+.memory-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 11px;
+    background: #e4edda;
+}
+
+.memory-card p {
+    font-size: 11px;
+    padding: 12px 5px;
+    color: #71825d;
+}
+
+.memory-note {
+    text-align: center;
+    font-size: 12px;
+    color: #87916f;
+    margin-top: 22px;
+    line-height: 1.9;
+}
+
+/* MUSIC PLAYER */
+
+.music-box {
+    background: #f1f5e7;
+    border: 1px solid #dce8d1;
+    border-radius: 17px;
+    padding: 18px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.music-box p {
+    font-size: 12px;
+    margin-bottom: 9px;
+    color: #657354;
+}
+
+.music-toggle {
+    margin-top: 10px;
+    padding: 10px 22px;
+}
+
+.music-status {
+    font-size: 11px;
+    color: #82916c;
+    margin-top: 10px;
+}
+
+/* LETTER */
+
+.letter {
+    background: #f4f7eb;
+    border-radius: 18px;
+    padding: 23px;
+    border: 1px solid #dce8d1;
+    font-size: 13px;
+    line-height: 2.1;
+    color: #5c654d;
+    text-align: left;
+}
+
+.letter p {
+    margin-bottom: 16px;
+}
+
+.letter .signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: 29px;
+    color: var(--green-dark);
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 27px;
+}
+
+.page-number {
+    font-size: 11px;
+    color: #9aa985;
+    white-space: nowrap;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 21px;
+    font-size: 10px;
+    color: #9aa985;
+    line-height: 1.8;
+}
+
+/* HEART ANIMATION */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    z-index: 5;
+    pointer-events: none;
+    animation: heartUp 5s linear forwards;
+}
+
+@keyframes heartUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    15% { opacity: .8; }
+    100% {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 480px) {
+    .slide {
+        padding: 27px 17px;
+        border-radius: 21px;
+    }
+
+    h1 { font-size: 36px; }
+    h2 { font-size: 21px; }
+
+    .opening-title { font-size: 37px; }
+
+    .letter {
+        padding: 17px;
+        font-size: 12px;
+        line-height: 2;
+    }
+
+    .memory-card img {
+        aspect-ratio: 3 / 4;
+        height: auto;
+    }
+
+    .calendar { gap: 5px; }
+
+    .calendar div {
+        padding: 8px 0;
+        font-size: 11px;
+    }
+
+    button {
+        padding: 11px 16px;
+        font-size: 11px;
+    }
+
+    .envelope-image {
+        max-width: 245px;
+        height: 225px;
+    }
+
+    .question-card { padding: 15px; }
+}
+
+@media(max-width: 350px) {
+    .memories { gap: 9px; }
+
+    .memory-card img {
+        aspect-ratio: 3 / 4;
+        height: auto;
+    }
+
+    .navigation { gap: 5px; }
+    .page-number { font-size: 9px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="floating one">🌻</div>
+<div class="floating two">🍃</div>
+<div class="floating three">🦋</div>
+
+<!-- MUSIK LATAR -->
+
+<audio id="backgroundMusic" loop preload="auto" playsinline>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<!-- HALAMAN PEMBUKA -->
+
+<section class="slide active" id="openingPage">
+
+    <div class="opening-page">
+
+        <p class="small-title">
+            A little surprise for my favorite person
+        </p>
+
+        <p class="opening-description">
+            Hai, Ibu! Ada sesuatu yang spesial buat Ibu.
+            <br>
+            Dibuat dengan banyak cinta dan sedikit rasa malu hehe.
+        </p>
+
+        <img
+            src="envelope.png"
+            alt="Amplop spesial untuk Ibu"
+            class="envelope-image"
+        >
+
+        <button class="open-button" onclick="openEnvelope()">
+            OPEN MY LETTER ♡
+        </button>
+
+        <div class="opening-footer">
+            A little website, with a whole lot of love ♡
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HALAMAN 1: PERTANYAAN -->
+
+<section class="slide">
+
+    <p class="small-title">A little question for you</p>
+
+    <h1>Hai, Ibuku Tersayangg!</h1>
+
+    <p class="description">
+        sebelum masuk ke kejutan selanjutnya,
+        saya punya beberapa pertanyaan buat ibu.
+        jawab dengan jujur yaa, bu! Hehe.
+    </p>
+
+    <div class="question-card">
+
+        <div class="question-number">PERTANYAAN 01</div>
+
+        <h3>
+            Ibu bahagia nggak hari ini?
+            Semoga banyak hal baik yang bikin Ibu tersenyum! 🥺
+        </h3>
+
+        <textarea
+            id="jawaban1"
+            placeholder="Tulis jawaban Ibu di sini..."
+        ></textarea>
+
+    </div>
+
+    <div class="question-card">
+
+        <div class="question-number">PERTANYAAN 02</div>
+
+        <h3>
+            Dari semua kenangan kita, momen apa yang paling
+            Ibu ingat dan paling bikin Ibu bahagia?
+        </h3>
+
+        <textarea
+            id="jawaban2"
+            placeholder="Aku pengen tahu cerita Ibu..."
+        ></textarea>
+
+    </div>
+
+    <div class="question-card">
+
+        <div class="question-number">PERTANYAAN 03</div>
+
+        <h3>
+            Apa harapan atau pesan Ibu buat aku ke depannya?
+        </h3>
+
+        <textarea
+            id="jawaban3"
+            placeholder="Jawab jujur yaa, Bu..."
+        ></textarea>
+
+    </div>
+
+    <div class="submit-area">
+
+        <button
+            class="submit-button"
+            id="submitButton"
+            onclick="submitAnswers()"
+        >
+            KIRIM JAWABAN IBU
+        </button>
+
+        <p class="submit-status" id="submitStatus">
+            Jawaban Ibu bakal jadi salah satu kenangan berharga buat aku. ♡
+        </p>
+
+    </div>
+
+    <div class="navigation">
+
+        <button class="back" disabled>Previous</button>
+
+        <span class="page-number">02 / 05</span>
+
+        <button onclick="nextSlide()">Next →</button>
+
+    </div>
+
+    <div class="footer">
+        Aku selalu senang mendengar cerita Ibu
+    </div>
+
+</section>
+
+
+<!-- HALAMAN 2: KALENDER HARI IBU -->
+
+<section class="slide">
+
+    <p class="small-title">Today is all about you</p>
+
+    <p class="description">
+        Ada satu tanggal yang selalu punya tempat spesial
+        di hati aku. Hari untuk merayakan sosok yang
+        selalu memberikan cinta tanpa batas.
+    </p>
+
+    <div class="calendar-box">
+
+        <div class="calendar-header">
+
+            <h2>December 2026</h2>
+
+            <p>THE MONTH OF LOVE</p>
+
+        </div>
+
+        <div class="calendar">
+
+            <div class="day-name">Sen</div>
+            <div class="day-name">Sel</div>
+            <div class="day-name">Rab</div>
+            <div class="day-name">Kam</div>
+            <div class="day-name">Jum</div>
+            <div class="day-name">Sab</div>
+            <div class="day-name">Min</div>
+
+            <div class="date"></div>
+            <div class="date">1</div>
+            <div class="date">2</div>
+            <div class="date">3</div>
+            <div class="date">4</div>
+            <div class="date">5</div>
+            <div class="date">6</div>
+
+            <div class="date">7</div>
+            <div class="date">8</div>
+            <div class="date">9</div>
+            <div class="date">10</div>
+            <div class="date">11</div>
+            <div class="date">12</div>
+            <div class="date">13</div>
+
+            <div class="date">14</div>
+            <div class="date">15</div>
+            <div class="date">16</div>
+            <div class="date">17</div>
+            <div class="date">18</div>
+            <div class="date">19</div>
+            <div class="date">20</div>
+
+            <div class="date">21</div>
+            <div class="date special">22</div>
+            <div class="date">23</div>
+            <div class="date">24</div>
+            <div class="date">25</div>
+            <div class="date">26</div>
+            <div class="date">27</div>
+
+            <div class="date">28</div>
+            <div class="date">29</div>
+            <div class="date">30</div>
+            <div class="date">31</div>
+            <div class="date"></div>
+            <div class="date"></div>
+            <div class="date"></div>
+
+        </div>
+
+        <div class="birthday-message">
+
+            Hari untuk seseorang yang sangat berarti
+            dan selalu punya tempat di hati.
+
+            <strong>Happy Mother's Day, Ibu!!!</strong>
+
+            <p>22 December 2026</p>
+
+        </div>
+
+    </div>
+
+    <div class="description">
+        Terima kasih sudah menjadi rumah ternyaman,
+        tempat pulang, dan sumber cinta yang nggak pernah habis.
+    </div>
+
+    <div class="navigation">
+
+        <button class="back" onclick="prevSlide()">← Previous</button>
+
+        <span class="page-number">03 / 05</span>
+
+        <button onclick="nextSlide()">Next →</button>
+
+    </div>
+
+    <div class="footer">
+        Today, tomorrow, and always, you deserve the best ♡
+    </div>
+
+</section>
+
+
+<!-- HALAMAN 3: GALERI FOTO -->
+
+<section class="slide">
+
+    <p class="small-title">Our precious moments</p>
+
+    <p class="description">
+        Mungkin buat orang lain ini cuma foto biasa,
+        tapi buat aku setiap foto punya cerita.
+        Ada banyak momen yang nggak akan pernah aku lupain.
+    </p>
+
+    <div class="memories">
+
+        <div class="memory-card">
+
+            <img src="foto1.jpg" alt="Kenangan bersama Ibu">
+
+            <p>My favorite person</p>
+
+        </div>
+
+        <div class="memory-card">
+
+            <img src="foto2.jpg" alt="Kenangan bersama Ibu">
+
+            <p>My forever home</p>
+
+        </div>
+
+        <div class="memory-card">
+
+            <img src="foto3.jpg" alt="Kenangan bersama Ibu">
+
+            <p>One of my best memories</p>
+
+        </div>
+
+        <div class="memory-card">
+
+            <img src="foto4.jpg" alt="Kenangan bersama Ibu">
+
+            <p>Forever grateful, Buu</p>
+
+        </div>
+
+    </div>
+
+    <p class="memory-note">
+        Sejauh apa pun aku pergi, rumah akan selalu
+        terasa seperti Ibu. Terima kasih sudah jadi
+        tempat pulang terbaik buat aku. 🥺
+    </p>
+
+    <div class="navigation">
+
+        <button class="back" onclick="prevSlide()">← Previous</button>
+
+        <span class="page-number">04 / 05</span>
+
+        <button onclick="nextSlide()">Next →</button>
+
+    </div>
+
+    <div class="footer">
+        Four pictures, countless memories ♡
+    </div>
+
+</section>
+
+
+<!-- HALAMAN 4: SURAT UNTUK IBU -->
+
+<section class="slide">
+
+    <p class="small-title">Dear Ibu Sayang</p>
+
+    <p class="description">
+        Ada beberapa hal yang mungkin jarang aku ucapkan
+        secara langsung. Jadi, kali ini aku mau
+        menyampaikannya lewat surat kecil ini.
+    </p>
+
+    <div class="music-box">
+
+        <div class="letter">
+
+            <p>
+                selamat hari ibuu wanita hebatkuu!!
+            </p>
+
+            <p>
+                terimakasih atas segalanya sabar mu dalam menghadapi ku,
+                terimakasih atas segala usaha mu untuk menuruti semua
+                kehendak ku, terimakasih atas segala didikanmu untukuu,
+                mungkin kata terimakasih tidak akan cukup untk membalas
+                semua sabar, lelah, bahkan usaha mu untuk membesarkan ku,
+                maaf jika aku kadang membuatmu lelah dengan sikapku yang
+                susah diatur, hidup lebih lama lagi yaa buu, ibu harus
+                lihat anak bunda ini sukses dimasa depan dan bisa bahagiaa
+                kan bunda, bu? aku sayang bunda, terimakasih karna ibu
+                sudah bertahan demi aku dan berjuang mati matian untuk
+                melahirkan serta membesarkan akuu, panjang umurr dan
+                sehat selaluu yaa buu, love u moreee bu🤍🏡
+            </p>
+
+            <p>
+                SELAMATT HARII IBUU UNTUK SELURUH IBUU DIDUNIAA🤍🏡🫶🏻
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="navigation">
+
+        <button class="back" onclick="prevSlide()">← Previous</button>
+
+        <span class="page-number">05 / 05</span>
+
+        <button onclick="restart()">Start Again ↻</button>
+
+    </div>
+
+</section>
+
+</div>
+
+
+<script>
+
+/* PENGATURAN GOOGLE SHEETS */
+
+/*
+1. Buat Google Sheets.
+2. Buat Apps Script dan deploy sebagai Web App.
+3. Salin URL Web App yang berakhiran /exec.
+4. Tempel URL tersebut di bawah ini.
+*/
+
+const GOOGLE_SCRIPT_URL = "MASUKKAN_URL_WEB_APP_KAMU";
+
+
+/* PENGATURAN SLIDE */
+
+let currentSlide = 0;
+
+const slides = document.querySelectorAll('.slide');
+
+const music = document.getElementById('backgroundMusic');
+
+const musicStatus = document.getElementById('musicStatus');
+
+
+/* MUSIK */
+
+music.volume = 0.7;
+
+
+/* BUKA AMPLOP */
+
+function openEnvelope() {
+
+    music.volume = 0.7;
+
+    music.play().then(function() {
+
+        if (musicStatus) {
+            musicStatus.textContent =
+            "Musik sedang diputar untuk Ibu 💚";
+        }
+
+    }).catch(function() {
+
+        if (musicStatus) {
+            musicStatus.textContent =
+            "Kalau musik belum terdengar, tekan tombol Play ya, Bu.";
+        }
+
+    });
+
+    showSlide(1);
+
+    startHeartAnimation();
+
+}
+
+
+/* PLAY DAN PAUSE MUSIK */
+
+function toggleMusic() {
+
+    if (music.paused) {
+
+        music.play().then(function() {
+
+            musicStatus.textContent =
+            "Musik sedang diputar";
+
+        }).catch(function() {
+
+            musicStatus.textContent =
+            "Musik belum bisa diputar. Coba tekan lagi ya.";
+
+        });
+
+    } else {
+
+        music.pause();
+
+        musicStatus.textContent =
+        "Musik dijeda";
+
+    }
+
+}
+
+
+/* KIRIM JAWABAN KE GOOGLE SHEETS */
+
+function submitAnswers() {
+
+    const jawaban1 = document
+        .getElementById("jawaban1")
+        .value.trim();
+
+    const jawaban2 = document
+        .getElementById("jawaban2")
+        .value.trim();
+
+    const jawaban3 = document
+        .getElementById("jawaban3")
+        .value.trim();
+
+    const status = document.getElementById("submitStatus");
+
+    const submitButton = document.getElementById("submitButton");
+
+    if (!jawaban1 || !jawaban2 || !jawaban3) {
+
+        status.textContent =
+        "Isi semua pertanyaannya dulu ya, Bu.";
+
+        return;
+
+    }
+
+    if (
+        GOOGLE_SCRIPT_URL === "MASUKKAN_URL_WEB_APP_KAMU" ||
+        !GOOGLE_SCRIPT_URL.endsWith("/exec")
+    ) {
+
+        status.textContent =
+        "URL Google Sheets belum dipasang. Hubungkan dulu ya.";
+
+        return;
+
+    }
+
+    const data = new URLSearchParams();
+
+    data.append("jawaban1", jawaban1);
+    data.append("jawaban2", jawaban2);
+    data.append("jawaban3", jawaban3);
+
+    submitButton.disabled = true;
+
+    submitButton.textContent = "MENGIRIM...";
+
+    status.textContent =
+    "Sebentar ya, jawaban Ibu sedang dikirim";
+
+    fetch(GOOGLE_SCRIPT_URL, {
+
+        method: "POST",
+
+        mode: "no-cors",
+
+        body: data
+
+    })
+
+    .then(function() {
+
+        status.textContent =
+        "Permintaan pengiriman sudah dilakukan. Silakan cek Google Sheets untuk memastikan jawaban masuk. 💚";
+
+        document.getElementById("jawaban1").value = "";
+        document.getElementById("jawaban2").value = "";
+        document.getElementById("jawaban3").value = "";
+
+    })
+
+    .catch(function(error) {
+
+        status.textContent =
+        "Pengiriman gagal. Periksa koneksi internet dan coba lagi ya.";
+
+        console.error(error);
+
+    })
+
+    .finally(function() {
+
+        submitButton.disabled = false;
+
+        submitButton.textContent =
+        "KIRIM JAWABAN IBU";
+
+    });
+
+}
+
+
+/* PINDAH HALAMAN */
+
+function showSlide(index) {
+
+    slides.forEach(function(slide) {
+
+        slide.classList.remove('active');
+
+    });
+
+    slides[index].classList.add('active');
+
+    currentSlide = index;
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: 'smooth'
+
+    });
+
+}
+
+
+function nextSlide() {
+
+    if (currentSlide < slides.length - 1) {
+
+        showSlide(currentSlide + 1);
+
+    }
+
+}
+
+
+function prevSlide() {
+
+    if (currentSlide > 1) {
+
+        showSlide(currentSlide - 1);
+
+    }
+
+}
+
+
+function restart() {
+
+    showSlide(0);
+
+}
+
+
+/* ANIMASI HATI */
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const hearts = ["💚", "💛", "🤍", "🌻", "🍃"];
+
+    heart.textContent =
+        hearts[Math.floor(Math.random() * hearts.length)];
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 15) + "px";
+
+    heart.style.animationDuration =
+        (4 + Math.random() * 3) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(function() {
+
+        heart.remove();
+
+    }, 7000);
+
+}
+
+
+let heartInterval = null;
+
+function startHeartAnimation() {
+
+    if (heartInterval) return;
+
+    heartInterval = setInterval(createHeart, 900);
+
+}
+
+
+/* SELESAI */
+
+</script>
+
+</body>
+</html>
